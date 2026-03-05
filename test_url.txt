@@ -1,0 +1,8 @@
+https://www.google.com
+http://example.org
+www.github.com
+https://stackoverflow.com/questions/123
+ftp://invalid.com
+https://
+just_text
+www.example.co.in

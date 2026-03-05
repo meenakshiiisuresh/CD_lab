@@ -1,0 +1,25 @@
+%{
+#include<stdio.h>
+int valid = 0;
+%}
+
+%%
+
+[a-zA-Z0-9_]+@[a-zA-Z0-9]+\.[a-zA-Z]{2,3}    { valid = 1; printf("it is valid\n"); }
+.|\n                                          { }
+
+%%
+
+int yywrap() {
+    return 1;
+}
+
+int main() {
+    printf("enter the mail:");
+    yylex();
+    
+    if(!valid)
+        printf("it is not valid\n");
+    
+    return 0;
+}
